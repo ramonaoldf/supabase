@@ -101,7 +101,7 @@
     "nuqs": "^2.4.1",
     "openai": "^4.20.1",
     "openapi-fetch": "0.12.4",
-    "papaparse": "^5.3.1",
+    "papaparse": "^5.7.1",
     "path-to-regexp": "^8.0.0",
     "pg-minify": "^1.6.3",
     "randombytes": "^2.1.0",
